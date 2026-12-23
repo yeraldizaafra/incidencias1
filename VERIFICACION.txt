@@ -1,0 +1,13 @@
+INCIDENTIA - VALIDACIÓN DE ENTREGA
+
+[OK] Parser de Java con sintaxis de Java 17: Database.java y MainActivity.java.
+[OK] XML bien formado: manifiesto, estilos, cadenas e icono.
+[OK] Script de arranque Unix: sintaxis shell.
+[OK] Esquema SQL idéntico en database/ y assets/.
+[OK] SQLite portable: integridad y claves foráneas correctas.
+[OK] Credenciales de demostración contrastadas con hash PBKDF2.
+[OK] 4 tablas de negocio; 2 usuarios, 6 categorías, 3 incidencias de muestra, 5 registros de historial.
+[OK] Restricción de correo único, valores de estado y referencias a usuarios.
+[OK] Eliminación en cascada del historial para incidencia borrada (prueba revertida).
+[PENDIENTE] Gradle sync, compilación APK y prueba funcional en emulador o teléfono.
+Motivo: no hay SDK Android ni Gradle instalado en este entorno.
